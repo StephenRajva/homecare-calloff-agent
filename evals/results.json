@@ -1,0 +1,54 @@
+{
+  "strategies": {
+    "Nearest free caregiver (baseline)": {
+      "visits": 1306,
+      "fill_rate_pct": 100.0,
+      "rule_violation_pct": 63.6,
+      "continuity_pct": 1.8,
+      "avg_miles": 4.3,
+      "avg_match_score": 59.3,
+      "cost_per_filled_visit_usd": 71.64,
+      "p95_latency_ms": 0.6
+    },
+    "Greedy best score": {
+      "visits": 1306,
+      "fill_rate_pct": 92.6,
+      "rule_violation_pct": 0.0,
+      "continuity_pct": 17.1,
+      "avg_miles": 9.5,
+      "avg_match_score": 58.6,
+      "cost_per_filled_visit_usd": 72.18,
+      "p95_latency_ms": 0.7
+    },
+    "Optimal batch (Hungarian)": {
+      "visits": 1306,
+      "fill_rate_pct": 94.0,
+      "rule_violation_pct": 0.0,
+      "continuity_pct": 17.6,
+      "avg_miles": 9.6,
+      "avg_match_score": 58.7,
+      "cost_per_filled_visit_usd": 71.96,
+      "p95_latency_ms": 0.7
+    }
+  },
+  "agent": {
+    "call_offs": 150,
+    "assigned_pct": 89.3,
+    "escalated_pct": 10.7,
+    "rule_violations": 0,
+    "median_tool_calls": 4.0
+  },
+  "intake": {
+    "notes": 20,
+    "field_accuracy_pct": {
+      "required_level": 100.0,
+      "language": 100.0,
+      "gender_preference": 100.0,
+      "has_pets": 100.0,
+      "smoke_free_required": 100.0,
+      "hours_per_visit": 100.0
+    },
+    "all_fields_correct_pct": 100.0,
+    "misses": []
+  }
+}
